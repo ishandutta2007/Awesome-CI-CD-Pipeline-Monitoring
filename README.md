@@ -8,21 +8,16 @@
 
 <div align="center">
 
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-CI-CD-Pipeline-Monitoring?style=social)](https://github.com/ishandutta2007/Awesome-CI-CD-Pipeline-Monitoring/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-CI-CD-Pipeline-Monitoring?style=social)](https://github.com/ishandutta2007/Awesome-CI-CD-Pipeline-Monitoring/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
+<br/><br/>
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+![Awesome CI/CD Pipeline Monitoring Banner](assets/banner.svg)
 
 </div>
 
@@ -151,3 +146,50 @@ Below is a detailed comparison of commercial CI/CD Pipeline Monitoring, CI Visib
 | **[LinearB](https://linearb.io)** | **~$300M+ Est. Valuation** ($71M+ raised, Series B) | 📈 Software Delivery Management platform tracking PR cycle time, deploy frequency, CI bottlenecks, and `gitStream` workflow automation. | GitHub, GitLab, Bitbucket, Jira, Linear, CircleCI, GitHub Actions, Slack | **$29/contributor/month** (Essentials, 50-user min; **$59/user/mo** Enterprise, 100-user min) | **No permanent free tier**; **45-day free trial** with full DORA and cycle-time diagnostics |
 
 | **[Buildkite](https://buildkite.com)** | **~$200M+ Est. Valuation** ($28M+ raised, Series B) | 🏗️ Hybrid CI/CD platform featuring **Test Engine** for flaky test analytics, OTel build tracing, and real-time agent queue monitoring. | Self-hosted & hosted agents, OpenTelemetry, MCP server, GitHub, GitLab, Slack | **$30/active user/month** (Pro plan; includes 10 self-hosted agents; hosted compute metered) | **Permanent Free Tier**: Up to **5 users**, 10 concurrent jobs, & **2,000 hosted vCPU min/mo** |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Primary Focus & Capabilities | Supported CI/CD & Telemetry |
+|:---|:---|:---|:---|
+| **[apache/incubator-devlake](https://github.com/apache/incubator-devlake)** | [![GitHub Repo stars](https://img.shields.io/github/stars/apache/incubator-devlake?style=social&color=white)](https://github.com/apache/incubator-devlake/stargazers) | 📊 **Apache DevLake** — Open-source dev data platform that ingests, analyzes, and visualizes DORA metrics, CI/CD pipeline health, and PR cycle time. | GitHub Actions, GitLab CI, Jenkins, ArgoCD, Jira, SonarQube |
+| **[middlewarehq/middleware](https://github.com/middlewarehq/middleware)** | [![GitHub Repo stars](https://img.shields.io/github/stars/middlewarehq/middleware?style=social&color=white)](https://github.com/middlewarehq/middleware/stargazers) | 📈 **Middleware** — Open-source DORA metrics & engineering intelligence platform tracking deployment frequency, lead time, CFR, and MTTR. | GitHub, GitLab, Bitbucket, GitHub Actions, CircleCI |
+| **[GoogleCloudPlatform/fourkeys](https://github.com/GoogleCloudPlatform/fourkeys)** | [![GitHub Repo stars](https://img.shields.io/github/stars/GoogleCloudPlatform/fourkeys?style=social&color=white)](https://github.com/GoogleCloudPlatform/fourkeys/stargazers) | 🔑 **Four Keys** — Google Cloud's open-source DORA metrics pipeline ingesting GitHub, GitLab, and Cloud Build webhooks into BigQuery & Grafana. | GitHub, GitLab, Cloud Build, Tekton, ArgoCD |
+| **[kubeshop/testkube](https://github.com/kubeshop/testkube)** | [![GitHub Repo stars](https://img.shields.io/github/stars/kubeshop/testkube?style=social&color=white)](https://github.com/kubeshop/testkube/stargazers) | 🧪 **Testkube** — Kubernetes-native test orchestration and CI/CD test observability platform for flaky test tracking and artifact storage. | GitHub Actions, GitLab CI, Jenkins, ArgoCD, Prometheus |
+| **[mvisonneau/gitlab-ci-pipelines-exporter](https://github.com/mvisonneau/gitlab-ci-pipelines-exporter)** | [![GitHub Repo stars](https://img.shields.io/github/stars/mvisonneau/gitlab-ci-pipelines-exporter?style=social&color=white)](https://github.com/mvisonneau/gitlab-ci-pipelines-exporter/stargazers) | 🦊 **GitLab CI Pipelines Exporter** — Prometheus / OpenMetrics exporter for monitoring GitLab CI/CD pipeline durations, statuses, and runner queues. | GitLab CI, Prometheus, Grafana, Alertmanager |
+| **[equinix-labs/otel-cli](https://github.com/equinix-labs/otel-cli)** | [![GitHub Repo stars](https://img.shields.io/github/stars/equinix-labs/otel-cli?style=social&color=white)](https://github.com/equinix-labs/otel-cli/stargazers) | 📡 **otel-cli** — Command-line tool for emitting OpenTelemetry traces and spans directly from shell scripts and CI/CD pipeline steps. | Any CI/CD runner, OpenTelemetry Collector, Jaeger, Honeycomb |
+| **[inception-health/otel-export-trace-action](https://github.com/inception-health/otel-export-trace-action)** | [![GitHub Repo stars](https://img.shields.io/github/stars/inception-health/otel-export-trace-action?style=social&color=white)](https://github.com/inception-health/otel-export-trace-action/stargazers) | ⚡ **OTel Export Trace Action** — GitHub Action that exports workflow runs, jobs, and steps as OpenTelemetry traces for flamegraph analysis. | GitHub Actions, OTLP Collectors, Datadog, Grafana Tempo |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-CI-CD-Pipeline-Monitoring&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-CI-CD-Pipeline-Monitoring&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome CI/CD Pipeline Monitoring**! 🙏
+
+If this curated directory helped you discover better CI/CD observability, DORA metrics, or flaky test tooling:
+- ⭐ **Star** this repository on GitHub to help others find it
+- 🍴 **Fork** and contribute your favorite CI/CD monitoring tools
+- 📢 **Share** it with your DevOps, SRE, and Platform Engineering teams
+
+<a href="https://github.com/sponsors/ishandutta2007"><img src="https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-ff69b4?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor ishandutta2007" /></a>
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new SaaS platforms, open-source exporters, or updated pricing/star metrics.
+
+---
+
+## ⚖️ Disclaimer
+
+All trademarks, product names, and company logos are the property of their respective owners. Pricing, free tier limits, valuations, and star counts are provided for informational purposes and may change over time.
