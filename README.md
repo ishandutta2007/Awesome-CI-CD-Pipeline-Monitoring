@@ -9,7 +9,7 @@
 <div align="center">
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-CI-CD-Pipeline-Monitoring?style=social)](https://github.com/ishandutta2007/Awesome-CI-CD-Pipeline-Monitoring/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-CI-CD-Pipeline-Monitoring?style=social)](https://github.com/ishandutta2007/Awesome-CI-CD-Pipeline-Monitoring/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-CI-CD-Pipeline-Monitoring?style=social)](https://github.com/ishandutta2007/Awesome-CI-CD-Pipeline-Monitoring/network/members)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
@@ -153,7 +153,7 @@ Below is a detailed comparison of commercial CI/CD Pipeline Monitoring, CI Visib
 
 ### Top Open-Source Repositories (Ranked by Stars)
 
-| Repository | Stars | Primary Focus & Capabilities | Supported CI/CD & Telemetry |
+| Repository | GitHub_Stars | Primary Focus & Capabilities | Supported CI/CD & Telemetry |
 |:---|:---|:---|:---|
 | **[apache/incubator-devlake](https://github.com/apache/incubator-devlake)** | [![GitHub Repo stars](https://img.shields.io/github/stars/apache/incubator-devlake?style=social&color=white)](https://github.com/apache/incubator-devlake/stargazers) | 📊 **Apache DevLake** — Open-source dev data platform that ingests, analyzes, and visualizes DORA metrics, CI/CD pipeline health, and PR cycle time. | GitHub Actions, GitLab CI, Jenkins, ArgoCD, Jira, SonarQube |
 | **[middlewarehq/middleware](https://github.com/middlewarehq/middleware)** | [![GitHub Repo stars](https://img.shields.io/github/stars/middlewarehq/middleware?style=social&color=white)](https://github.com/middlewarehq/middleware/stargazers) | 📈 **Middleware** — Open-source DORA metrics & engineering intelligence platform tracking deployment frequency, lead time, CFR, and MTTR. | GitHub, GitLab, Bitbucket, GitHub Actions, CircleCI |
@@ -192,4 +192,4 @@ Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before
 
 ## ⚖️ Disclaimer
 
-All trademarks, product names, and company logos are the property of their respective owners. Pricing, free tier limits, valuations, and star counts are provided for informational purposes and may change over time.
+All trademarks, product names, and company logos are the property of their respective owners. Pricing, free tier limits, valuations, and Stars_Counts are provided for informational purposes and may change over time.
